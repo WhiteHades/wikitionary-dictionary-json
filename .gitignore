@@ -1,0 +1,7 @@
+# large source files (not needed in dictionary repo)
+raw-wiktextract-data.jsonl
+test-sample.jsonl
+
+# temp/archive folders
+dist-archive/
+temp-multi/
